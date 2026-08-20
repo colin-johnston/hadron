@@ -1,3 +1,5 @@
+
+
 # [Hadron](https://github.com/electronspin/hadron)
 
 **Hadron is a WordPress starter theme built upon Sage, using Foundation for Sites 6.2.**
@@ -11,7 +13,7 @@
 | Prerequisite    | How to check | How to install
 | --------------- | ------------ | ------------- |
 | PHP >= 5.4.x    | `php -v`     | [php.net](http://php.net/manual/en/install.php) |
-| Node.js 0.12.x  | `node -v`    | [nodejs.org](http://nodejs.org/) |
+| Node.js >= 0.12.0 | `node -v`    | [nodejs.org](http://nodejs.org/) |
 | gulp >= 3.8.10  | `gulp -v`    | `npm install -g gulp` |
 | Bower >= 1.3.12 | `bower -v`   | `npm install -g bower` |
 
@@ -161,5 +163,3 @@ This is my first project of this kind, and I'd appreciate any encouragement, sug
 
 
 Thanks to Ben Word ([@retlehs](https://twitter.com/retlehs)) and the team at Roots for creating Sage; I'm learning some good habits reading through your code and working with your tools. And thanks to the folks [@ZURB](https://twitter.com/ZURB) for creating Foundation---although the upgrade path from one major version to the next can be pretty hectic, it really is (in my opinion) the best heavy-duty front-end framework out there.
-
-
